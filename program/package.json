@@ -1,14 +1,18 @@
-"prisma": { "seed": "tsx prisma/seed.ts" }
-{
-  "name": "program",
+  {
+    "name": "program",
   "version": "0.1.0",
   "private": true,
+
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "eslint"
   },
+   "prisma": {
+    "seed": "tsx prisma/seed.ts"
+  },
+
   "dependencies": {
     "@prisma/client": "^6.19.3",
     "bcryptjs": "^3.0.3",
